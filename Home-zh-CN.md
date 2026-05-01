@@ -2,7 +2,7 @@
 
 > Language: 简体中文 | [English](Home-en)
 
-NetMedic 是一个面向 Windows 的 DNS 与网络连通性诊断/修复工具，重点处理软路由、跨区域出口、DNS 污染、DNS 劫持、DoH 和 NRPT 分流带来的实际问题。
+NetMedic 是一个跨平台 DNS 与网络连通性诊断/修复工具，重点处理软路由、跨区域出口、DNS 污染、DNS 劫持、DoH 和分流解析带来的实际问题。Windows 目前具备完整修复后端；macOS / Linux 已支持纯 Python 包安装和运行时预览，DNS 写入后端正在推进。
 
 当前版本：`1.0.1b1` / `1.0.1 preview beta1`  
 许可：MIT  
@@ -40,9 +40,9 @@ NetMedic 的目标不是替你“猜一个 DNS”，而是先测出问题在哪�
 
 | 平台 | 状态 |
 |---|---|
-| Windows 10 / 11 | 当前主要支持平台；Windows 11 支持系统级 DoH 配置 |
-| macOS | 包可安装；DNS 修改后端规划中 |
-| Linux | 包可安装；DNS 修改后端规划中 |
+| Windows 10 / 11 | 完整诊断与修复支持；Windows 11 支持系统级 DoH 配置 |
+| macOS 12+ | 纯 Python 包安装/运行时预览；DNS 修改后端进行中 |
+| Linux | 纯 Python 包安装/运行时预览；resolver 后端进行中 |
 
 跨平台抽象已经在 `netmedic/platform_adapter.py` 中预留。后端计划见 [[路线图|Roadmap]]。
 

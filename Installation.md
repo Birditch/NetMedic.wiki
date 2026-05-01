@@ -54,7 +54,7 @@ nm --lang ja status
 pip install https://github.com/Birditch/NetMedic/releases/download/v1.0.1-beta.1/netmedic-1.0.1b1-py3-none-any.whl
 ```
 
-wheel 是纯 Python wheel，适合 Windows x64 / x86 / ARM64，以及未来的 macOS / Linux 后端。
+wheel 是纯 Python wheel，适合 Windows x64 / x86 / ARM64，也适合 macOS / Linux 的预览运行时和后续后端。
 
 ## 方法四：pipx
 
@@ -73,7 +73,7 @@ brew tap birditch/netmedic https://github.com/Birditch/NetMedic
 brew install netmedic
 ```
 
-当前 macOS 后端仍在规划中，所以 Homebrew 路径主要面向包分发和后续跨平台开发。
+当前 macOS DNS 写入后端仍在推进中，所以 Homebrew 路径主要面向包分发、预览运行时和后续跨平台开发。
 
 ## 计划中的包管理器
 

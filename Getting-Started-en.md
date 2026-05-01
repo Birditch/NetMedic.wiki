@@ -13,7 +13,7 @@ This page gives first-time users the shortest practical path through NetMedic.
 | Shell | PowerShell recommended |
 | Privileges | Diagnostics do not need admin; system DNS, NRPT, hosts, and restore operations do |
 
-macOS and Linux are currently install/development targets. DNS-mutating backends are planned.
+macOS and Linux currently have pure-Python package/runtime preview support. DNS-mutating backends are in progress.
 
 ## Run from Source
 

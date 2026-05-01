@@ -2,7 +2,7 @@
 
 > Language: [简体中文](Home-zh-CN) | English
 
-NetMedic is a DNS and network connectivity doctor. Its primary runtime target is Windows, especially Windows machines behind soft routers, policy routers, VPN exits, regional split-routing setups, or networks where UDP/53 DNS is intercepted.
+NetMedic is a cross-platform DNS and network connectivity doctor. Windows has the full repair backend today, especially for machines behind soft routers, policy routers, VPN exits, regional split-routing setups, or networks where UDP/53 DNS is intercepted. macOS and Linux support is available as a pure-Python package/runtime preview while their DNS-mutating backends land.
 
 Current package version: `1.0.1b1` / `1.0.1 preview beta1`  
 License: MIT  
@@ -40,9 +40,9 @@ NetMedic first measures the failure mode, then offers a reversible repair path.
 
 | Platform | Status |
 |---|---|
-| Windows 10 / 11 | Main supported runtime today; Windows 11 is required for native system DoH setup |
-| macOS | Package can install; DNS-mutating backend is planned |
-| Linux | Package can install; DNS-mutating backend is planned |
+| Windows 10 / 11 | Full diagnostic and repair support; Windows 11 is recommended for native system DoH setup |
+| macOS 12+ | Pure-Python package/runtime preview; DNS-mutating backend in progress |
+| Linux | Pure-Python package/runtime preview; resolver backend in progress |
 
 The cross-platform abstraction is scaffolded in `netmedic/platform_adapter.py`. See [[Roadmap|Roadmap-en]] for planned macOS and Linux work.
 

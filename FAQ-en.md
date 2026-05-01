@@ -53,7 +53,7 @@ Windows 10 can run diagnostics and some helper commands. Native system DoH setup
 
 ## Can macOS or Linux use NetMedic?
 
-The package and code structure are moving toward cross-platform support. DNS-mutating backends for macOS and Linux are not complete yet, so those platforms are currently best for installation testing, read-only development, and backend contributions.
+Yes. The package and code structure support a cross-platform direction, and macOS/Linux have pure-Python package/runtime preview support. DNS-mutating backends are not complete yet, so those platforms are currently best for installation testing, development, and backend contributions.
 
 ## Why not do all split DNS on the router?
 

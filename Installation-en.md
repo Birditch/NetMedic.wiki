@@ -73,7 +73,7 @@ brew tap birditch/netmedic https://github.com/Birditch/NetMedic
 brew install netmedic
 ```
 
-The current macOS backend is not complete, so this path is mainly for package distribution and future cross-platform work.
+The current macOS DNS-mutating backend is not complete, so this path is mainly for package distribution, runtime preview, and future cross-platform work.
 
 ## Planned Package Managers
 

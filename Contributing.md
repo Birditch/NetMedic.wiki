@@ -69,7 +69,7 @@ python -m compileall netmedic
 
 ## 平台后端
 
-Windows 后端当前是主路径。macOS / Linux 后端规划见 [[路线图|Roadmap]]。
+Windows 后端当前是完整修复路径。macOS / Linux 已有包安装和运行时预览支持，DNS 写入后端见 [[路线图|Roadmap]]。
 
 贡献平台后端时，请优先保持 `PlatformAdapter` 的抽象稳定，避免让上层 CLI 依赖平台细节。
 

@@ -71,7 +71,7 @@ Use IETF language codes such as `de`, `fr`, or `pt-BR`.
 
 ## Platform Backends
 
-Windows is the current primary runtime. macOS and Linux work is tracked in the roadmap.
+Windows is the current full repair runtime. macOS and Linux have package/runtime preview support, with DNS-mutating backend work tracked in the roadmap.
 
 When adding a backend, keep the `PlatformAdapter` contract stable and avoid leaking platform-specific behavior into the CLI layer.
 

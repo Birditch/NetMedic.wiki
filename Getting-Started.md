@@ -13,7 +13,7 @@
 | 终端 | PowerShell 推荐 |
 | 权限 | 只诊断不需要管理员；修改 DNS、NRPT、hosts 或还原配置需要管理员 |
 
-macOS / Linux 目前以安装和开发支持为主，DNS 修改后端仍在规划中。
+macOS / Linux 目前支持纯 Python 包安装和运行时预览，DNS 修改后端仍在推进中。
 
 ## 从源码运行
 

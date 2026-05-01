@@ -1,8 +1,8 @@
 # NetMedic Wiki
 
-NetMedic is a DNS and network connectivity doctor focused on Windows today, with packaging and adapter work in place for future macOS and Linux support.
+NetMedic is a cross-platform DNS and network connectivity doctor. Windows has the full repair backend today, while macOS and Linux support is available as a pure-Python package/runtime preview with DNS-mutating backends in progress.
 
-NetMedic 是一个 DNS 与网络连通性诊断/修复工具，目前以 Windows 为主要运行平台，并为未来 macOS / Linux 后端预留了包分发和平台抽象。
+NetMedic 是一个跨平台 DNS 与网络连通性诊断/修复工具。Windows 目前具备完整修复后端，macOS / Linux 已支持纯 Python 包安装和运行时预览，DNS 写入后端正在推进。
 
 ## Language
 
@@ -17,7 +17,7 @@ NetMedic 是一个 DNS 与网络连通性诊断/修复工具，目前以 Windows
 | Current package version | `1.0.1b1` |
 | Display version | `1.0.1 preview beta1` |
 | License | MIT |
-| Main runtime target | Windows 10 / 11 |
+| Platforms | Windows 10 / 11, macOS 12+, Linux |
 
 ## Quick Start
 
